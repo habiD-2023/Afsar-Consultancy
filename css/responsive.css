@@ -1,0 +1,293 @@
+/* =========================================
+   AFSAR CORPORATION × iMIGRATION
+   RESPONSIVE STYLESHEET
+========================================= */
+
+/* TABLETS — 1024px */
+
+@media (max-width: 1024px) {
+  :root {
+    --container-width: 960px;
+  }
+
+  .hero-container {
+    gap: 35px;
+  }
+
+  .hero-title {
+    font-size: clamp(2.6rem, 5vw, 4rem);
+  }
+
+  .services-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .destinations-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .leadership-grid {
+    gap: 25px;
+  }
+
+  .footer-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* SMALL TABLETS — 768px */
+
+@media (max-width: 768px) {
+  :root {
+    --section-space: 65px;
+  }
+
+  .topbar {
+    display: none;
+  }
+
+  .navbar {
+    min-height: 76px;
+  }
+
+  .nav-container {
+    position: relative;
+  }
+
+  .menu-toggle {
+    display: flex;
+  }
+
+  .nav-menu {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    display: none;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0;
+    padding: 15px 22px 22px;
+    background: var(--color-white);
+    border-top: 1px solid var(--color-border);
+    box-shadow: var(--shadow-medium);
+    z-index: 100;
+  }
+
+  .nav-menu.open {
+    display: flex;
+  }
+
+  .nav-link {
+    display: block;
+    padding: 13px 5px;
+  }
+
+  .nav-cta {
+    margin-top: 10px;
+    text-align: center;
+  }
+
+  .hero-container,
+  .intro-grid,
+  .about-grid,
+  .mission-grid,
+  .service-detail-grid,
+  .destination-detail-grid,
+  .form-layout,
+  .contact-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-content {
+    max-width: 650px;
+  }
+
+  .hero-image-wrapper {
+    min-height: 350px;
+  }
+
+  .hero-image {
+    min-height: 350px;
+  }
+
+  .hero-note {
+    right: 15px;
+  }
+
+  .intro-image-wrapper {
+    max-width: 600px;
+  }
+
+  .why-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .process-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .leadership-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .faq-preview-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .services-page-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .destinations-page-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .form-introduction {
+    max-width: 650px;
+  }
+
+  .contact-map {
+    min-height: 300px;
+  }
+}
+
+/* MOBILE — 576px */
+
+@media (max-width: 576px) {
+  :root {
+    --section-space: 52px;
+  }
+
+  .container {
+    width: min(100% - 32px, var(--container-width));
+  }
+
+  .brand-logo {
+    width: 45px;
+    height: 45px;
+  }
+
+  .brand-name {
+    font-size: 1rem;
+  }
+
+  .brand-subtitle {
+    font-size: 0.62rem;
+  }
+
+  .hero-title {
+    font-size: clamp(2.25rem, 11vw, 3.2rem);
+  }
+
+  .hero-description {
+    font-size: 0.95rem;
+  }
+
+  .hero-actions,
+  .cta-actions,
+  .form-actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .hero-actions .btn,
+  .cta-actions .btn,
+  .form-actions .btn {
+    width: 100%;
+  }
+
+  .hero-image-wrapper,
+  .hero-image {
+    min-height: 270px;
+  }
+
+  .hero-note {
+    position: relative;
+    right: auto;
+    bottom: auto;
+    margin: 12px 0 0 auto;
+    width: fit-content;
+  }
+
+  .services-grid,
+  .destinations-grid,
+  .process-grid,
+  .leadership-grid,
+  .services-page-grid,
+  .destinations-page-grid,
+  .values-grid,
+  .blog-grid,
+  .footer-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .service-item {
+    padding: 25px;
+  }
+
+  .page-hero {
+    min-height: 260px;
+  }
+
+  .page-hero h1 {
+    font-size: 2.3rem;
+  }
+
+  .form-wrapper {
+    padding: 24px 18px;
+  }
+
+  .form-row {
+    grid-template-columns: 1fr;
+  }
+
+  .footer-bottom-content {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .whatsapp-float {
+    width: 50px;
+    height: 50px;
+    right: 15px;
+    bottom: 15px;
+  }
+}
+
+/* VERY SMALL MOBILE — 380px */
+
+@media (max-width: 380px) {
+  .container {
+    width: calc(100% - 24px);
+  }
+
+  .brand-name {
+    font-size: 0.9rem;
+  }
+
+  .brand-subtitle {
+    font-size: 0.55rem;
+  }
+
+  .hero-title {
+    font-size: 2.1rem;
+  }
+
+  .btn {
+    padding: 12px 18px;
+  }
+}
+
+/* ACCESSIBILITY */
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

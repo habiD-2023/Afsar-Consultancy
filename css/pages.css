@@ -1,0 +1,501 @@
+/* =====================================================
+   AFSAR CORPORATION CONSULTANTS × iMigration
+   INDIVIDUAL PAGE STYLES
+   ===================================================== */
+
+/* 01. INNER PAGE HERO */
+
+.page-hero {
+  padding-block: 85px;
+  background-color: var(--color-terracotta);
+}
+
+.page-hero-content {
+  max-width: 760px;
+}
+
+.page-hero h1 {
+  margin-bottom: 20px;
+}
+
+.page-hero p {
+  max-width: 650px;
+  font-size: var(--text-lg);
+}
+
+.page-hero .breadcrumb {
+  margin-bottom: 28px;
+}
+
+/* 02. ABOUT PAGE */
+
+.about-introduction {
+  padding-block: 100px;
+}
+
+.about-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 70px;
+}
+
+.about-image {
+  width: 100%;
+  height: 470px;
+  object-fit: cover;
+}
+
+.about-copy h2 {
+  margin-bottom: 24px;
+}
+
+.about-copy p {
+  margin-bottom: 18px;
+}
+
+.mission-vision {
+  padding-block: 90px;
+  background-color: var(--color-terracotta);
+}
+
+.mission-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 25px;
+}
+
+.mission-item {
+  padding: 35px;
+  background-color: var(--color-white);
+  border-left: 3px solid var(--color-orange);
+}
+
+.mission-item h3 {
+  margin-bottom: 16px;
+}
+
+/* 03. COMPANY VALUES */
+
+.values-section {
+  padding-block: 100px;
+}
+
+.values-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+.value-item {
+  padding: 28px;
+  border: 1px solid var(--color-border);
+}
+
+.value-item h3 {
+  margin-bottom: 12px;
+}
+
+/* 04. SERVICES OVERVIEW */
+
+.services-overview {
+  padding-block: 100px;
+}
+
+.services-page-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.services-page-item {
+  padding: 32px;
+  background-color: var(--color-white);
+  border: 1px solid var(--color-border);
+}
+
+.services-page-item h3 {
+  margin-bottom: 15px;
+}
+
+.services-page-item p {
+  margin-bottom: 20px;
+}
+
+.service-category {
+  display: inline-block;
+  margin-bottom: 18px;
+  color: var(--color-orange);
+  font-size: var(--text-xs);
+  font-weight: var(--weight-bold);
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+/* 05. INDIVIDUAL SERVICE PAGES */
+
+.service-detail {
+  padding-block: 90px;
+}
+
+.service-detail-grid {
+  display: grid;
+  grid-template-columns: 1.4fr 0.6fr;
+  gap: 65px;
+}
+
+.service-detail-content h2 {
+  margin-bottom: 20px;
+}
+
+.service-detail-content h3 {
+  margin-top: 35px;
+  margin-bottom: 15px;
+}
+
+.service-detail-content p {
+  margin-bottom: 18px;
+}
+
+.service-detail-sidebar {
+  align-self: start;
+  padding: 30px;
+  background-color: var(--color-terracotta);
+}
+
+.service-detail-sidebar h3 {
+  margin-bottom: 18px;
+}
+
+.service-detail-sidebar .btn {
+  width: 100%;
+  margin-top: 20px;
+}
+
+.detail-list {
+  padding-left: 20px;
+  list-style: disc;
+}
+
+.detail-list li {
+  margin-bottom: 12px;
+  color: var(--color-text-secondary);
+}
+
+/* 06. DESTINATIONS OVERVIEW */
+
+.destinations-page {
+  padding-block: 100px;
+}
+
+.destinations-page-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.destination-card {
+  background-color: var(--color-white);
+  border: 1px solid var(--color-border);
+  overflow: hidden;
+}
+
+.destination-card-image {
+  width: 100%;
+  height: 240px;
+  object-fit: cover;
+}
+
+.destination-card-content {
+  padding: 24px;
+}
+
+.destination-card-content h3 {
+  margin-bottom: 12px;
+}
+
+.destination-card-content p {
+  margin-bottom: 18px;
+}
+
+/* 07. INDIVIDUAL DESTINATION PAGES */
+
+.destination-detail {
+  padding-block: 90px;
+}
+
+.destination-detail-grid {
+  display: grid;
+  grid-template-columns: 1.3fr 0.7fr;
+  gap: 60px;
+}
+
+.destination-detail-content h2 {
+  margin-bottom: 20px;
+}
+
+.destination-detail-content h3 {
+  margin-top: 32px;
+  margin-bottom: 14px;
+}
+
+.destination-detail-content p {
+  margin-bottom: 16px;
+}
+
+.destination-info {
+  padding: 30px;
+  background-color: var(--color-terracotta);
+}
+
+.destination-info h3 {
+  margin-bottom: 20px;
+}
+
+.official-source {
+  display: inline-block;
+  margin-top: 20px;
+  color: var(--color-orange);
+  font-weight: var(--weight-semibold);
+  text-decoration: underline;
+}
+
+/* 08. BLOG OVERVIEW */
+
+.blog-section {
+  padding-block: 100px;
+}
+
+.blog-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 28px;
+}
+
+.blog-card {
+  background-color: var(--color-white);
+  border: 1px solid var(--color-border);
+  overflow: hidden;
+}
+
+.blog-card-image {
+  width: 100%;
+  height: 230px;
+  object-fit: cover;
+}
+
+.blog-card-content {
+  padding: 25px;
+}
+
+.blog-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-bottom: 15px;
+  color: var(--color-text-secondary);
+  font-size: var(--text-xs);
+}
+
+.blog-card h3 {
+  margin-bottom: 14px;
+  font-size: var(--text-xl);
+}
+
+.blog-card p {
+  margin-bottom: 20px;
+  font-size: var(--text-sm);
+}
+
+/* 09. BLOG ARTICLE */
+
+.article-section {
+  padding-block: 85px;
+}
+
+.article-container {
+  max-width: 820px;
+  margin-inline: auto;
+}
+
+.article-header {
+  margin-bottom: 35px;
+}
+
+.article-header h1 {
+  margin-bottom: 20px;
+}
+
+.article-featured-image {
+  width: 100%;
+  height: 430px;
+  object-fit: cover;
+  margin-bottom: 35px;
+}
+
+.article-body h2 {
+  margin-top: 38px;
+  margin-bottom: 18px;
+}
+
+.article-body h3 {
+  margin-top: 28px;
+  margin-bottom: 12px;
+}
+
+.article-body p {
+  margin-bottom: 22px;
+}
+
+.article-body ul {
+  padding-left: 22px;
+  list-style: disc;
+  margin-bottom: 25px;
+}
+
+.article-body li {
+  margin-bottom: 12px;
+  color: var(--color-text-secondary);
+}
+
+.article-disclaimer {
+  margin-top: 40px;
+  padding: 22px;
+  background-color: var(--color-terracotta);
+  border-left: 3px solid var(--color-orange);
+}
+
+/* 10. LEGAL PAGES */
+
+.legal-section {
+  padding-block: 80px;
+}
+
+.legal-container {
+  max-width: 850px;
+  margin-inline: auto;
+}
+
+.legal-container h2 {
+  margin-top: 38px;
+  margin-bottom: 16px;
+  font-size: var(--text-2xl);
+}
+
+.legal-container h3 {
+  margin-top: 25px;
+  margin-bottom: 12px;
+}
+
+.legal-container p {
+  margin-bottom: 18px;
+}
+
+.legal-container ul {
+  padding-left: 22px;
+  list-style: disc;
+  margin-bottom: 20px;
+}
+
+.legal-container li {
+  margin-bottom: 10px;
+  color: var(--color-text-secondary);
+}
+
+/* 11. NOT FOUND PAGE */
+
+.not-found {
+  min-height: 65vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding-block: 80px;
+  text-align: center;
+}
+
+.not-found-content {
+  max-width: 600px;
+}
+
+.not-found-code {
+  display: block;
+  color: var(--color-orange);
+  font-family: var(--font-heading);
+  font-size: clamp(5rem, 12vw, 9rem);
+  font-weight: var(--weight-extrabold);
+  line-height: 1;
+  margin-bottom: 20px;
+}
+
+.not-found h1 {
+  margin-bottom: 18px;
+}
+
+.not-found p {
+  margin-bottom: 28px;
+}
+
+/* 12. RESPONSIVE PAGE STYLES */
+
+@media (max-width: 950px) {
+  .services-page-grid,
+  .destinations-page-grid,
+  .blog-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .values-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .service-detail-grid,
+  .destination-detail-grid {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+}
+
+@media (max-width: 768px) {
+  .about-grid {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .about-image {
+    height: 350px;
+  }
+
+  .mission-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .page-hero {
+    padding-block: 65px;
+  }
+
+  .article-featured-image {
+    height: 300px;
+  }
+}
+
+@media (max-width: 560px) {
+  .services-page-grid,
+  .destinations-page-grid,
+  .blog-grid,
+  .values-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .about-introduction,
+  .services-overview,
+  .destinations-page,
+  .blog-section,
+  .legal-section {
+    padding-block: 65px;
+  }
+
+  .mission-item,
+  .service-detail-sidebar {
+    padding: 24px;
+  }
+}

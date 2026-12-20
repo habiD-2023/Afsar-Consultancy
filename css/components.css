@@ -1,0 +1,520 @@
+/* =====================================================
+   AFSAR CORPORATION CONSULTANTS × iMigration
+   REUSABLE COMPONENTS
+   ===================================================== */
+
+/* 01. TOP INFORMATION BAR */
+
+.topbar {
+  background-color: var(--color-chocolate);
+  color: var(--color-white);
+  padding: 9px 0;
+  font-size: var(--text-xs);
+}
+
+.topbar-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+}
+
+.topbar-contact {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.topbar a {
+  color: var(--color-white);
+  transition: color var(--transition-fast);
+}
+
+.topbar a:hover {
+  color: #e8b38d;
+}
+
+/* 02. MAIN NAVIGATION */
+
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  width: 100%;
+  background-color: var(--color-warm-white);
+  border-bottom: 1px solid var(--color-border);
+  transition: box-shadow var(--transition-normal);
+}
+
+.navbar.scrolled {
+  box-shadow: var(--shadow-soft);
+}
+
+.nav-container {
+  min-height: 88px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 30px;
+}
+
+/* 03. BRAND / LOGO AREA */
+
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  flex-shrink: 0;
+}
+
+.brand-logo {
+  width: 58px;
+  height: 58px;
+  object-fit: contain;
+}
+
+.brand-text {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.25;
+}
+
+.brand-name {
+  font-family: var(--font-heading);
+  font-size: 18px;
+  font-weight: var(--weight-extrabold);
+  color: var(--color-charcoal);
+  letter-spacing: -0.5px;
+}
+
+.brand-subtitle {
+  font-size: 10px;
+  font-weight: var(--weight-semibold);
+  letter-spacing: 2px;
+  color: var(--color-orange);
+  text-transform: uppercase;
+}
+
+/* 04. NAVIGATION LINKS */
+
+.nav-menu {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+
+.nav-link {
+  position: relative;
+  padding: 10px 0;
+  font-family: var(--font-heading);
+  font-size: var(--text-sm);
+  font-weight: var(--weight-semibold);
+  color: var(--color-charcoal);
+  transition: color var(--transition-fast);
+}
+
+.nav-link::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 2px;
+  width: 0;
+  height: 2px;
+  background-color: var(--color-orange);
+  transition: width var(--transition-normal);
+}
+
+.nav-link:hover,
+.nav-link.active {
+  color: var(--color-orange);
+}
+
+.nav-link:hover::after,
+.nav-link.active::after {
+  width: 100%;
+}
+
+/* 05. NAVIGATION CTA */
+
+.nav-cta {
+  flex-shrink: 0;
+}
+
+/* 06. MOBILE MENU BUTTON */
+
+.menu-toggle {
+  display: none;
+  width: 44px;
+  height: 44px;
+  border: 1px solid var(--color-border);
+  background-color: transparent;
+  color: var(--color-chocolate);
+  font-size: 24px;
+  align-items: center;
+  justify-content: center;
+}
+
+/* 07. BUTTON VARIANTS */
+
+.btn-outline-light {
+  background-color: transparent;
+  color: var(--color-white);
+  border-color: rgba(255, 255, 255, 0.7);
+}
+
+.btn-outline-light:hover {
+  background-color: var(--color-white);
+  color: var(--color-chocolate);
+}
+
+.btn-small {
+  min-height: 42px;
+  padding: 9px 19px;
+  font-size: var(--text-xs);
+}
+
+.btn-large {
+  min-height: 56px;
+  padding: 15px 32px;
+}
+
+/* 08. SERVICE ELEMENTS */
+
+.service-number {
+  display: inline-block;
+  margin-bottom: 18px;
+  color: var(--color-orange);
+  font-family: var(--font-heading);
+  font-size: var(--text-sm);
+  font-weight: var(--weight-bold);
+  letter-spacing: 2px;
+}
+
+.service-item {
+  position: relative;
+  padding: 30px;
+  background-color: var(--color-white);
+  border: 1px solid var(--color-border);
+  transition:
+    border-color var(--transition-normal),
+    transform var(--transition-normal);
+}
+
+.service-item:hover {
+  border-color: var(--color-orange);
+  transform: translateY(-4px);
+}
+
+.service-item h3 {
+  margin-bottom: 14px;
+}
+
+.service-item p {
+  font-size: var(--text-sm);
+}
+
+.service-item .text-link {
+  margin-top: 20px;
+  font-size: var(--text-sm);
+}
+
+/* 09. SECTION DIVIDERS */
+
+.section-divider {
+  width: 55px;
+  height: 3px;
+  background-color: var(--color-orange);
+  margin: 20px 0;
+}
+
+.section-divider.center {
+  margin-inline: auto;
+}
+
+/* 10. BREADCRUMB */
+
+.breadcrumb {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  font-size: var(--text-sm);
+  color: var(--color-text-secondary);
+}
+
+.breadcrumb a {
+  color: var(--color-orange);
+}
+
+.breadcrumb a:hover {
+  color: var(--color-burgundy);
+}
+
+/* 11. CTA SECTION */
+
+.cta-section {
+  padding: 85px 0;
+  background-color: var(--color-chocolate);
+  color: var(--color-white);
+}
+
+.cta-content {
+  max-width: 760px;
+  margin-inline: auto;
+  text-align: center;
+}
+
+.cta-content h2 {
+  color: var(--color-white);
+  margin-bottom: 20px;
+}
+
+.cta-content p {
+  color: rgba(255, 255, 255, 0.75);
+  margin-bottom: 30px;
+}
+
+.cta-actions {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+/* 12. MAIN FOOTER */
+
+.footer {
+  background-color: var(--color-chocolate);
+  color: var(--color-white);
+  padding-top: 75px;
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr 1fr 1.2fr;
+  gap: 45px;
+  padding-bottom: 55px;
+}
+
+.footer-brand {
+  margin-bottom: 20px;
+}
+
+.footer-brand .brand-name {
+  color: var(--color-white);
+}
+
+.footer-description {
+  max-width: 330px;
+  color: rgba(255, 255, 255, 0.68);
+  font-size: var(--text-sm);
+  line-height: 1.8;
+}
+
+.footer-column h4 {
+  color: var(--color-white);
+  font-size: var(--text-base);
+  margin-bottom: 22px;
+}
+
+.footer-links {
+  display: flex;
+  flex-direction: column;
+  gap: 13px;
+}
+
+.footer-links a {
+  color: rgba(255, 255, 255, 0.68);
+  font-size: var(--text-sm);
+  transition: color var(--transition-fast);
+}
+
+.footer-links a:hover {
+  color: #e8b38d;
+}
+
+.footer-contact p {
+  color: rgba(255, 255, 255, 0.68);
+  font-size: var(--text-sm);
+  margin-bottom: 12px;
+}
+
+.footer-contact a {
+  color: var(--color-white);
+}
+
+.footer-bottom {
+  border-top: 1px solid rgba(255, 255, 255, 0.15);
+  padding: 22px 0;
+}
+
+.footer-bottom-content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.footer-bottom p {
+  color: rgba(255, 255, 255, 0.6);
+  font-size: var(--text-xs);
+}
+
+/* 13. SOCIAL LINKS */
+
+.social-links {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: 22px;
+}
+
+.social-links a {
+  width: 38px;
+  height: 38px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  color: var(--color-white);
+  transition: all var(--transition-normal);
+}
+
+.social-links a:hover {
+  background-color: var(--color-orange);
+  border-color: var(--color-orange);
+}
+
+/* 14. WHATSAPP FLOATING BUTTON */
+
+.whatsapp-float {
+  position: fixed;
+  right: 25px;
+  bottom: 25px;
+  z-index: 900;
+
+  width: 56px;
+  height: 56px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background-color: #25d366;
+  color: var(--color-white);
+
+  border-radius: 50%;
+  font-size: 26px;
+
+  box-shadow: var(--shadow-medium);
+  transition: transform var(--transition-normal);
+}
+
+.whatsapp-float:hover {
+  transform: translateY(-4px);
+}
+
+/* 15. RESPONSIVE COMPONENTS */
+
+@media (max-width: 1050px) {
+  .nav-menu {
+    gap: 18px;
+  }
+
+  .footer-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .topbar-content {
+    justify-content: center;
+  }
+
+  .topbar-contact {
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px 20px;
+  }
+
+  .nav-container {
+    min-height: 76px;
+  }
+
+  .brand-logo {
+    width: 48px;
+    height: 48px;
+  }
+
+  .brand-name {
+    font-size: 16px;
+  }
+
+  .menu-toggle {
+    display: flex;
+  }
+
+  .nav-menu {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+
+    display: none;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0;
+
+    padding: 15px 24px 25px;
+    background-color: var(--color-warm-white);
+    border-top: 1px solid var(--color-border);
+    box-shadow: var(--shadow-medium);
+  }
+
+  .nav-menu.open {
+    display: flex;
+  }
+
+  .nav-link {
+    display: block;
+    padding: 13px 0;
+  }
+
+  .nav-cta {
+    display: none;
+  }
+
+  .footer-grid {
+    grid-template-columns: 1fr;
+    gap: 35px;
+  }
+
+  .footer-bottom-content {
+    flex-direction: column;
+    text-align: center;
+  }
+}
+
+@media (max-width: 480px) {
+  .brand-logo {
+    width: 42px;
+    height: 42px;
+  }
+
+  .brand-name {
+    font-size: 14px;
+  }
+
+  .brand-subtitle {
+    font-size: 9px;
+  }
+
+  .whatsapp-float {
+    right: 16px;
+    bottom: 16px;
+    width: 50px;
+    height: 50px;
+  }
+}
