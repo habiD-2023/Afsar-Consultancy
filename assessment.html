@@ -1,0 +1,689 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Free Initial Assessment | Afsar Corporation Consultants</title>
+    <meta
+      name="description"
+      content="Share your education, career and travel plans with Afsar Corporation Consultants through our preliminary assessment form."
+    />
+
+    <link rel="stylesheet" href="css/global.css" />
+    <link rel="stylesheet" href="css/components.css" />
+    <link rel="stylesheet" href="css/home.css" />
+    <link rel="stylesheet" href="css/pages.css" />
+    <link rel="stylesheet" href="css/forms.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+
+    <style>
+      .assessment-intro {
+        max-width: 760px;
+        margin-bottom: 40px;
+      }
+
+      .assessment-notice {
+        background: #f3e5df;
+        border-left: 4px solid #a84427;
+        padding: 18px 22px;
+        margin-bottom: 30px;
+        line-height: 1.7;
+      }
+
+      .assessment-form {
+        max-width: 900px;
+        margin: 0 auto;
+        background: #fff;
+        padding: 35px;
+        border: 1px solid #e9e5e1;
+      }
+
+      .assessment-form fieldset {
+        border: 0;
+        padding: 0;
+        margin: 0 0 35px;
+      }
+
+      .assessment-form legend {
+        width: 100%;
+        font-size: 1.35rem;
+        font-weight: 700;
+        color: #30201d;
+        padding-bottom: 15px;
+        margin-bottom: 22px;
+        border-bottom: 1px solid #e9e5e1;
+      }
+
+      .assessment-form .form-group {
+        margin-bottom: 22px;
+      }
+
+      .assessment-form label {
+        display: block;
+        font-weight: 600;
+        margin-bottom: 9px;
+        color: #30201d;
+      }
+
+      .assessment-form input,
+      .assessment-form select,
+      .assessment-form textarea {
+        width: 100%;
+        padding: 13px 15px;
+        border: 1px solid #d9d3ce;
+        background: #fff;
+        font: inherit;
+        border-radius: 3px;
+      }
+
+      .assessment-form input:focus,
+      .assessment-form select:focus,
+      .assessment-form textarea:focus {
+        outline: 2px solid #a84427;
+        outline-offset: 2px;
+      }
+
+      .assessment-form textarea {
+        min-height: 120px;
+        resize: vertical;
+      }
+
+      .assessment-form .form-row {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px;
+      }
+
+      .assessment-form .required {
+        color: #a84427;
+      }
+
+      .assessment-form .form-consent {
+        display: flex;
+        align-items: flex-start;
+        gap: 12px;
+        margin-bottom: 24px;
+      }
+
+      .assessment-form .form-consent input {
+        width: auto;
+        margin-top: 5px;
+      }
+
+      .assessment-form .form-consent label {
+        font-weight: 400;
+        line-height: 1.6;
+        margin: 0;
+      }
+
+      .assessment-submit {
+        width: 100%;
+      }
+
+      .assessment-status {
+        display: none;
+        padding: 15px;
+        margin-top: 20px;
+        line-height: 1.6;
+      }
+
+      .assessment-status.success {
+        display: block;
+        background: #e8f2e2;
+        color: #315b28;
+      }
+
+      .assessment-status.error {
+        display: block;
+        background: #f3e5df;
+        color: #762d20;
+      }
+
+      .assessment-footer-note {
+        margin-top: 25px;
+        color: #77716d;
+        font-size: 0.9rem;
+        line-height: 1.7;
+      }
+
+      @media (max-width: 576px) {
+        .assessment-form {
+          padding: 22px 17px;
+        }
+
+        .assessment-form .form-row {
+          grid-template-columns: 1fr;
+          gap: 0;
+        }
+      }
+    </style>
+  </head>
+
+  <body>
+    <!-- TOP BAR -->
+    <div class="topbar">
+      <div class="container topbar-content">
+        <div class="topbar-contact">
+          <span>Pakistan: 03073983720</span>
+          <span>UK: 0346 9488727</span>
+        </div>
+        <span>Your Vision.... Our Process...</span>
+      </div>
+    </div>
+
+    <!-- NAVIGATION -->
+    <header class="navbar">
+      <div class="container nav-container">
+        <a href="index.html" class="brand">
+          <img
+            src="images/afsar-logo.png"
+            alt="Afsar Corporation Consultants"
+            class="brand-logo"
+          />
+          <div class="brand-text">
+            <span class="brand-name">AFSAR CORPORATION</span>
+            <span class="brand-subtitle">CONSULTANTS × iMigration</span>
+          </div>
+        </a>
+
+        <button
+          class="menu-toggle"
+          aria-label="Toggle navigation"
+          aria-expanded="false"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+        <nav class="nav-menu">
+          <a href="index.html" class="nav-link">Home</a>
+          <a href="about.html" class="nav-link">About</a>
+          <a href="services.html" class="nav-link">Services</a>
+          <a href="destinations.html" class="nav-link">Destinations</a>
+          <a href="blog.html" class="nav-link">Blog</a>
+          <a href="contact.html" class="nav-link">Contact</a>
+          <a href="consultation.html" class="btn btn-primary nav-cta"
+            >Get Consultation</a
+          >
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <!-- PAGE HERO -->
+      <section class="page-hero">
+        <div class="container page-hero-content">
+          <span class="hero-eyebrow">START YOUR JOURNEY</span>
+          <h1>Initial Assessment</h1>
+          <p>
+            Tell us about your goals so our team can understand your
+            requirements and discuss possible next steps.
+          </p>
+          <div class="breadcrumb">
+            <a href="index.html">Home</a>
+            <span>/</span>
+            <span>Assessment</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- ASSESSMENT FORM -->
+      <section class="section form-section">
+        <div class="container">
+          <div class="assessment-intro">
+            <span class="section-label">PERSONALISED ENQUIRY</span>
+            <h2>Let's Understand Your Plans</h2>
+            <p>
+              Complete the following questions as accurately as possible. Our
+              team can use this information to understand your enquiry.
+            </p>
+          </div>
+
+          <div class="assessment-notice">
+            <strong>Please note:</strong>
+            This is a preliminary information form, not an official visa
+            application or immigration eligibility assessment. Submitting it
+            does not guarantee approval or any particular outcome.
+          </div>
+
+          <form id="assessmentForm" class="assessment-form" novalidate>
+            <!-- PERSONAL INFORMATION -->
+            <fieldset>
+              <legend>01. Personal Information</legend>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="fullName"
+                    >Full Name <span class="required">*</span></label
+                  >
+                  <input
+                    type="text"
+                    id="fullName"
+                    name="fullName"
+                    required
+                    autocomplete="name"
+                  />
+                </div>
+
+                <div class="form-group">
+                  <label for="email"
+                    >Email Address <span class="required">*</span></label
+                  >
+                  <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    required
+                    autocomplete="email"
+                  />
+                </div>
+              </div>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="phone"
+                    >Phone Number <span class="required">*</span></label
+                  >
+                  <input
+                    type="tel"
+                    id="phone"
+                    name="phone"
+                    required
+                    autocomplete="tel"
+                  />
+                </div>
+
+                <div class="form-group">
+                  <label for="residence">Country of Residence</label>
+                  <input
+                    type="text"
+                    id="residence"
+                    name="residence"
+                    placeholder="e.g. Pakistan"
+                  />
+                </div>
+              </div>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="ageRange">Age Range</label>
+                  <select id="ageRange" name="ageRange">
+                    <option value="">Select age range</option>
+                    <option>Under 18</option>
+                    <option>18–24</option>
+                    <option>25–34</option>
+                    <option>35–44</option>
+                    <option>45–54</option>
+                    <option>55 or above</option>
+                  </select>
+                </div>
+
+                <div class="form-group">
+                  <label for="nationality">Nationality</label>
+                  <input type="text" id="nationality" name="nationality" />
+                </div>
+              </div>
+            </fieldset>
+
+            <!-- SERVICE INTEREST -->
+            <fieldset>
+              <legend>02. Your Main Interest</legend>
+
+              <div class="form-group">
+                <label for="service"
+                  >What service are you interested in?
+                  <span class="required">*</span></label
+                >
+                <select id="service" name="service" required>
+                  <option value="">Choose a service</option>
+                  <option>Immigration Consultancy</option>
+                  <option>Study Visa</option>
+                  <option>Work Visa</option>
+                  <option>English Test Preparation</option>
+                  <option>Ticketing</option>
+                  <option>English Content Writing</option>
+                  <option>Other</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="destination">Preferred Destination</label>
+                <select id="destination" name="destination">
+                  <option value="">Choose a destination</option>
+                  <option>United Kingdom</option>
+                  <option>Canada</option>
+                  <option>Australia</option>
+                  <option>Other</option>
+                  <option>Not Decided Yet</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="timeframe">When are you planning to proceed?</label>
+                <select id="timeframe" name="timeframe">
+                  <option value="">Select a timeframe</option>
+                  <option>As soon as possible</option>
+                  <option>Within 3 months</option>
+                  <option>Within 6 months</option>
+                  <option>Within 12 months</option>
+                  <option>More than a year</option>
+                  <option>Just exploring options</option>
+                </select>
+              </div>
+            </fieldset>
+
+            <!-- EDUCATION -->
+            <fieldset>
+              <legend>03. Education & Qualifications</legend>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="education">Highest Education Level</label>
+                  <select id="education" name="education">
+                    <option value="">Select education</option>
+                    <option>Secondary School</option>
+                    <option>Higher Secondary / Intermediate</option>
+                    <option>Diploma</option>
+                    <option>Bachelor's Degree</option>
+                    <option>Master's Degree</option>
+                    <option>Doctorate</option>
+                    <option>Other</option>
+                  </select>
+                </div>
+
+                <div class="form-group">
+                  <label for="field">Field of Study</label>
+                  <input
+                    type="text"
+                    id="field"
+                    name="field"
+                    placeholder="e.g. Business, Science, IT"
+                  />
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="graduationYear">Year of Completion</label>
+                <input
+                  type="number"
+                  id="graduationYear"
+                  name="graduationYear"
+                  min="1950"
+                  max="2100"
+                  placeholder="e.g. 2024"
+                />
+              </div>
+            </fieldset>
+
+            <!-- ENGLISH -->
+            <fieldset>
+              <legend>04. English Language Proficiency</legend>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="englishLevel">Current English Level</label>
+                  <select id="englishLevel" name="englishLevel">
+                    <option value="">Select level</option>
+                    <option>Beginner</option>
+                    <option>Elementary</option>
+                    <option>Intermediate</option>
+                    <option>Upper Intermediate</option>
+                    <option>Advanced</option>
+                    <option>Not Sure</option>
+                  </select>
+                </div>
+
+                <div class="form-group">
+                  <label for="englishTest">English Test Status</label>
+                  <select id="englishTest" name="englishTest">
+                    <option value="">Select status</option>
+                    <option>IELTS completed</option>
+                    <option>PTE completed</option>
+                    <option>Other test completed</option>
+                    <option>Preparing for a test</option>
+                    <option>Not taken any test</option>
+                  </select>
+                </div>
+              </div>
+            </fieldset>
+
+            <!-- EXPERIENCE -->
+            <fieldset>
+              <legend>05. Work Experience</legend>
+
+              <div class="form-group">
+                <label for="experience">Do you have work experience?</label>
+                <select id="experience" name="experience">
+                  <option value="">Select an option</option>
+                  <option>No work experience</option>
+                  <option>Less than 1 year</option>
+                  <option>1–2 years</option>
+                  <option>3–5 years</option>
+                  <option>6–10 years</option>
+                  <option>More than 10 years</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="occupation">Current Occupation</label>
+                <input
+                  type="text"
+                  id="occupation"
+                  name="occupation"
+                  placeholder="e.g. Student, Teacher, Engineer"
+                />
+              </div>
+            </fieldset>
+
+            <!-- FINANCIAL READINESS -->
+            <fieldset>
+              <legend>06. Financial Readiness</legend>
+
+              <div class="form-group">
+                <label for="financialPlan"
+                  >Have you considered your budget for this journey?</label
+                >
+                <select id="financialPlan" name="financialPlan">
+                  <option value="">Select an option</option>
+                  <option>Yes, I have a planned budget</option>
+                  <option>I am still arranging finances</option>
+                  <option>I need guidance about estimated costs</option>
+                  <option>Not decided yet</option>
+                </select>
+              </div>
+            </fieldset>
+
+            <!-- ADDITIONAL INFORMATION -->
+            <fieldset>
+              <legend>07. Additional Information</legend>
+
+              <div class="form-group">
+                <label for="message">Tell us more about your plans</label>
+                <textarea
+                  id="message"
+                  name="message"
+                  placeholder="Describe your goals, questions or any relevant information..."
+                ></textarea>
+              </div>
+            </fieldset>
+
+            <!-- CONSENT -->
+            <div class="form-consent">
+              <input
+                type="checkbox"
+                id="privacyConsent"
+                name="privacyConsent"
+                required
+              />
+              <label for="privacyConsent">
+                I agree that Afsar Corporation Consultants may use the
+                information I provide to respond to my enquiry. I have read the
+                <a href="privacy.html">Privacy Policy</a>.
+                <span class="required">*</span>
+              </label>
+            </div>
+
+            <button type="submit" class="btn btn-primary assessment-submit">
+              Submit Initial Assessment
+            </button>
+
+            <div
+              id="assessmentStatus"
+              class="assessment-status"
+              role="status"
+              aria-live="polite"
+            ></div>
+
+            <p class="assessment-footer-note">
+              Do not include passport numbers, bank account details, passwords
+              or other sensitive personal information in this form. This form is
+              currently a front-end demonstration and is not connected to a
+              submission server.
+            </p>
+          </form>
+        </div>
+      </section>
+
+      <!-- CTA -->
+      <section class="cta-section">
+        <div class="container cta-content">
+          <div>
+            <span class="section-label">NEED ASSISTANCE?</span>
+            <h2>Prefer to Speak With Our Team?</h2>
+            <p>Contact us directly to discuss your requirements.</p>
+          </div>
+
+          <div class="cta-actions">
+            <a href="consultation.html" class="btn btn-primary"
+              >Book Consultation</a
+            >
+            <a href="contact.html" class="btn btn-outline-light">Contact Us</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <a href="index.html" class="brand">
+              <img
+                src="images/afsar-logo.png"
+                alt="Afsar Corporation Consultants"
+                class="brand-logo"
+              />
+              <div class="brand-text">
+                <span class="brand-name">AFSAR CORPORATION</span>
+                <span class="brand-subtitle">CONSULTANTS × iMigration</span>
+              </div>
+            </a>
+
+            <p class="footer-description">
+              Your Vision.... Our Process... Supporting your education,
+              immigration and travel journey.
+            </p>
+          </div>
+
+          <div class="footer-column">
+            <h3>Quick Links</h3>
+            <ul class="footer-links">
+              <li><a href="index.html">Home</a></li>
+              <li><a href="about.html">About Us</a></li>
+              <li><a href="services.html">Services</a></li>
+              <li><a href="destinations.html">Destinations</a></li>
+              <li><a href="blog.html">Blog</a></li>
+              <li><a href="assessment.html">Assessment</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-column">
+            <h3>Our Services</h3>
+            <ul class="footer-links">
+              <li><a href="services/immigration.html">Immigration</a></li>
+              <li><a href="services/study-visa.html">Study Visa</a></li>
+              <li><a href="services/work-visa.html">Work Visa</a></li>
+              <li><a href="services/ticketing.html">Ticketing</a></li>
+              <li>
+                <a href="services/english-preparation.html"
+                  >English Preparation</a
+                >
+              </li>
+              <li>
+                <a href="services/content-writing.html">Content Writing</a>
+              </li>
+            </ul>
+          </div>
+
+          <div class="footer-column footer-contact">
+            <h3>Contact Us</h3>
+            <p>Pakistan: <a href="tel:+923073983720">03073983720</a></p>
+            <p>UK: <a href="tel:+443469488727">0346 9488727</a></p>
+            <p><a href="contact.html">Send an Enquiry</a></p>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <div class="footer-bottom-content">
+            <p>© 2026 Afsar Corporation Consultants. All rights reserved.</p>
+            <div>
+              <a href="privacy.html">Privacy Policy</a>
+              <a href="terms.html">Terms & Conditions</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- WHATSAPP -->
+    <a
+      href="https://wa.me/923073983720"
+      class="whatsapp-float"
+      target="_blank"
+      rel="noopener noreferrer"
+      aria-label="Contact us on WhatsApp"
+    >
+      WhatsApp
+    </a>
+
+    <!-- SHARED JAVASCRIPT -->
+    <script src="js/navigation.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/forms.js"></script>
+    <script src="js/faq.js"></script>
+    <script src="js/animations.js"></script>
+
+    <!-- ASSESSMENT FORM VALIDATION -->
+    <script>
+      document.addEventListener("DOMContentLoaded", function () {
+        const form = document.getElementById("assessmentForm");
+        const status = document.getElementById("assessmentStatus");
+
+        form.addEventListener("submit", function (event) {
+          event.preventDefault();
+
+          status.className = "assessment-status";
+          status.textContent = "";
+
+          if (!form.checkValidity()) {
+            form.reportValidity();
+
+            status.textContent =
+              "Please complete all required fields and accept the privacy consent.";
+
+            status.classList.add("error");
+            return;
+          }
+
+          status.textContent =
+            "Your information has passed the form validation. This demonstration form is not connected to a server, so your assessment has NOT been sent. Please contact our team directly to submit your enquiry.";
+
+          status.classList.add("success");
+        });
+      });
+    </script>
+  </body>
+</html>

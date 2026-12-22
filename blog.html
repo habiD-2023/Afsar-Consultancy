@@ -1,0 +1,537 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>
+      Immigration & Education Insights | Afsar Corporation Consultants
+    </title>
+
+    <meta
+      name="description"
+      content="Explore immigration, study visa, work visa, English preparation and travel guidance from Afsar Corporation Consultants."
+    />
+
+    <link rel="stylesheet" href="css/global.css" />
+    <link rel="stylesheet" href="css/components.css" />
+    <link rel="stylesheet" href="css/home.css" />
+    <link rel="stylesheet" href="css/pages.css" />
+    <link rel="stylesheet" href="css/forms.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+
+    <style>
+      .blog-intro {
+        max-width: 720px;
+        margin-bottom: 45px;
+      }
+
+      .blog-filter {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px;
+        margin-bottom: 35px;
+      }
+
+      .blog-filter button {
+        padding: 10px 20px;
+        border: 1px solid #e9e5e1;
+        background: transparent;
+        color: #30201d;
+        cursor: pointer;
+        transition: 0.25s;
+        font: inherit;
+      }
+
+      .blog-filter button:hover,
+      .blog-filter button.active {
+        background: #a84427;
+        border-color: #a84427;
+        color: #fff;
+      }
+
+      .blog-card {
+        overflow: hidden;
+      }
+
+      .blog-card-image {
+        height: 230px;
+        overflow: hidden;
+        background: #e9e5e1;
+      }
+
+      .blog-card-image img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        display: block;
+        transition: transform 0.4s ease;
+      }
+
+      .blog-card:hover .blog-card-image img {
+        transform: scale(1.04);
+      }
+
+      .blog-card-content {
+        padding: 25px;
+      }
+
+      .blog-category {
+        display: inline-block;
+        margin-bottom: 12px;
+        color: #a84427;
+        font-size: 0.78rem;
+        font-weight: 700;
+        text-transform: uppercase;
+        letter-spacing: 1px;
+      }
+
+      .blog-card-content h2 {
+        font-size: 1.35rem;
+        margin-bottom: 12px;
+        line-height: 1.4;
+      }
+
+      .blog-card-content p {
+        color: #77716d;
+        line-height: 1.7;
+        margin-bottom: 18px;
+      }
+
+      .blog-read-more {
+        color: #a84427;
+        font-weight: 700;
+        text-decoration: none;
+      }
+
+      .blog-read-more:hover {
+        color: #762d20;
+      }
+
+      .blog-card[hidden] {
+        display: none !important;
+      }
+
+      .blog-empty {
+        display: none;
+        text-align: center;
+        padding: 35px;
+        color: #77716d;
+      }
+
+      .blog-disclaimer {
+        margin-top: 45px;
+        padding: 22px;
+        background: #f3e5df;
+        border-left: 4px solid #a84427;
+        line-height: 1.7;
+      }
+
+      @media (max-width: 576px) {
+        .blog-filter {
+          gap: 8px;
+        }
+
+        .blog-filter button {
+          padding: 9px 13px;
+          font-size: 0.85rem;
+        }
+
+        .blog-card-image {
+          height: 200px;
+        }
+      }
+    </style>
+  </head>
+
+  <body>
+    <!-- TOP BAR -->
+    <div class="topbar">
+      <div class="container topbar-content">
+        <div class="topbar-contact">
+          <span>Pakistan: 03073983720</span>
+          <span>UK: 0346 9488727</span>
+        </div>
+        <span>Your Vision.... Our Process...</span>
+      </div>
+    </div>
+
+    <!-- NAVIGATION -->
+    <header class="navbar">
+      <div class="container nav-container">
+        <a href="index.html" class="brand">
+          <img
+            src="images/afsar-logo.png"
+            alt="Afsar Corporation Consultants"
+            class="brand-logo"
+          />
+          <div class="brand-text">
+            <span class="brand-name">AFSAR CORPORATION</span>
+            <span class="brand-subtitle">CONSULTANTS × iMigration</span>
+          </div>
+        </a>
+
+        <button
+          class="menu-toggle"
+          aria-label="Toggle navigation"
+          aria-expanded="false"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+        <nav class="nav-menu">
+          <a href="index.html" class="nav-link">Home</a>
+          <a href="about.html" class="nav-link">About</a>
+          <a href="services.html" class="nav-link">Services</a>
+          <a href="destinations.html" class="nav-link">Destinations</a>
+          <a href="blog.html" class="nav-link active">Blog</a>
+          <a href="contact.html" class="nav-link">Contact</a>
+          <a href="consultation.html" class="btn btn-primary nav-cta"
+            >Get Consultation</a
+          >
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <!-- PAGE HERO -->
+      <section class="page-hero">
+        <div class="container page-hero-content">
+          <span class="hero-eyebrow">KNOWLEDGE & GUIDANCE</span>
+          <h1>Insights for Your Next Journey</h1>
+          <p>
+            Explore useful information about immigration, education, career
+            opportunities, English preparation and travel.
+          </p>
+          <div class="breadcrumb">
+            <a href="index.html">Home</a>
+            <span>/</span>
+            <span>Blog</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- BLOG SECTION -->
+      <section class="section blog-section">
+        <div class="container">
+          <div class="blog-intro">
+            <span class="section-label">THE AFSAR JOURNAL</span>
+            <h2>Explore Our Latest Insights</h2>
+            <p>
+              Practical reading resources to help you understand your education,
+              immigration and travel journey.
+            </p>
+          </div>
+
+          <!-- FILTER BUTTONS -->
+          <div class="blog-filter" aria-label="Filter articles">
+            <button class="active" data-filter="all">All Topics</button>
+            <button data-filter="immigration">Immigration</button>
+            <button data-filter="education">Education</button>
+            <button data-filter="career">Career</button>
+            <button data-filter="english">English</button>
+            <button data-filter="travel">Travel</button>
+          </div>
+
+          <!-- BLOG GRID -->
+          <div class="blog-grid">
+            <!-- ARTICLE 1 -->
+            <article class="blog-card" data-category="immigration">
+              <div class="blog-card-image">
+                <img
+                  src="images/destinations/united-kingdom.jpg"
+                  alt="United Kingdom travel destination"
+                  loading="lazy"
+                />
+              </div>
+              <div class="blog-card-content">
+                <span class="blog-category">Immigration</span>
+                <h2>Understanding the Immigration Journey</h2>
+                <p>
+                  Learn about the general stages of an immigration journey, from
+                  researching suitable options to preparing documentation.
+                </p>
+                <a href="consultation.html" class="blog-read-more">
+                  Discuss Your Plans →
+                </a>
+              </div>
+            </article>
+
+            <!-- ARTICLE 2 -->
+            <article class="blog-card" data-category="education">
+              <div class="blog-card-image">
+                <img
+                  src="images/destinations/canada.jpg"
+                  alt="International education destination"
+                  loading="lazy"
+                />
+              </div>
+              <div class="blog-card-content">
+                <span class="blog-category">Education</span>
+                <h2>How to Plan Your Study Abroad Journey</h2>
+                <p>
+                  Explore important considerations when researching
+                  universities, courses, admission requirements and budgets.
+                </p>
+                <a href="consultation.html" class="blog-read-more">
+                  Explore Study Options →
+                </a>
+              </div>
+            </article>
+
+            <!-- ARTICLE 3 -->
+            <article class="blog-card" data-category="career">
+              <div class="blog-card-image">
+                <img
+                  src="images/services/work-visa.jpg"
+                  alt="Professional career planning"
+                  loading="lazy"
+                />
+              </div>
+              <div class="blog-card-content">
+                <span class="blog-category">Career</span>
+                <h2>Preparing for International Career Opportunities</h2>
+                <p>
+                  Discover how professional experience, relevant skills and
+                  careful research can support your career planning.
+                </p>
+                <a href="consultation.html" class="blog-read-more">
+                  Discuss Career Plans →
+                </a>
+              </div>
+            </article>
+
+            <!-- ARTICLE 4 -->
+            <article class="blog-card" data-category="english">
+              <div class="blog-card-image">
+                <img
+                  src="images/services/english-preparation.jpg"
+                  alt="English language preparation"
+                  loading="lazy"
+                />
+              </div>
+              <div class="blog-card-content">
+                <span class="blog-category">English Preparation</span>
+                <h2>Building a Consistent English Learning Routine</h2>
+                <p>
+                  Learn how regular reading, listening, writing and speaking
+                  practice can help strengthen your English skills.
+                </p>
+                <a href="consultation.html" class="blog-read-more">
+                  Explore Preparation →
+                </a>
+              </div>
+            </article>
+
+            <!-- ARTICLE 5 -->
+            <article class="blog-card" data-category="travel">
+              <div class="blog-card-image">
+                <img
+                  src="images/services/ticketing.jpg"
+                  alt="Travel planning and ticketing"
+                  loading="lazy"
+                />
+              </div>
+              <div class="blog-card-content">
+                <span class="blog-category">Travel</span>
+                <h2>Things to Consider Before International Travel</h2>
+                <p>
+                  Review general travel planning considerations, including
+                  documents, itinerary and booking arrangements.
+                </p>
+                <a href="consultation.html" class="blog-read-more">
+                  Ask About Travel →
+                </a>
+              </div>
+            </article>
+
+            <!-- ARTICLE 6 -->
+            <article class="blog-card" data-category="immigration">
+              <div class="blog-card-image">
+                <img
+                  src="images/services/immigration.jpg"
+                  alt="Immigration document preparation"
+                  loading="lazy"
+                />
+              </div>
+              <div class="blog-card-content">
+                <span class="blog-category">Immigration</span>
+                <h2>Why Document Preparation Matters</h2>
+                <p>
+                  Understand why accurate information, organised documents and
+                  careful preparation are important when planning an
+                  application.
+                </p>
+                <a href="consultation.html" class="blog-read-more">
+                  Get Guidance →
+                </a>
+              </div>
+            </article>
+          </div>
+
+          <div class="blog-empty" id="blogEmpty">
+            No articles found in this category.
+          </div>
+
+          <div class="blog-disclaimer">
+            <strong>Important Information:</strong>
+            Articles on this website are intended for general information and
+            educational purposes. Immigration and visa requirements can change.
+            Always verify current requirements through the relevant official
+            government or institutional website. Afsar Corporation Consultants
+            does not guarantee visa approval.
+          </div>
+        </div>
+      </section>
+
+      <!-- CTA -->
+      <section class="cta-section">
+        <div class="container cta-content">
+          <div>
+            <span class="section-label">LET'S TALK</span>
+            <h2>Have Questions About Your Next Step?</h2>
+            <p>
+              Speak with our team to discuss your education, immigration or
+              travel plans.
+            </p>
+          </div>
+          <div class="cta-actions">
+            <a href="consultation.html" class="btn btn-primary">
+              Request Consultation
+            </a>
+            <a href="contact.html" class="btn btn-outline-light">
+              Contact Us
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <a href="index.html" class="brand">
+              <img
+                src="images/afsar-logo.png"
+                alt="Afsar Corporation Consultants"
+                class="brand-logo"
+              />
+              <div class="brand-text">
+                <span class="brand-name">AFSAR CORPORATION</span>
+                <span class="brand-subtitle">CONSULTANTS × iMigration</span>
+              </div>
+            </a>
+            <p class="footer-description">
+              Supporting your education, immigration and travel planning with
+              guidance and professional assistance.
+            </p>
+          </div>
+
+          <div class="footer-column">
+            <h3>Quick Links</h3>
+            <ul class="footer-links">
+              <li><a href="index.html">Home</a></li>
+              <li><a href="about.html">About Us</a></li>
+              <li><a href="services.html">Our Services</a></li>
+              <li><a href="destinations.html">Destinations</a></li>
+              <li><a href="blog.html">Blog</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-column">
+            <h3>Our Services</h3>
+            <ul class="footer-links">
+              <li><a href="services/immigration.html">Immigration</a></li>
+              <li><a href="services/study-visa.html">Study Visa</a></li>
+              <li><a href="services/work-visa.html">Work Visa</a></li>
+              <li><a href="services/ticketing.html">Ticketing</a></li>
+              <li>
+                <a href="services/english-preparation.html"
+                  >English Preparation</a
+                >
+              </li>
+              <li>
+                <a href="services/content-writing.html">Content Writing</a>
+              </li>
+            </ul>
+          </div>
+
+          <div class="footer-column footer-contact">
+            <h3>Contact Us</h3>
+            <p>Pakistan: <a href="tel:+923073983720">03073983720</a></p>
+            <p>UK: <a href="tel:+443469488727">0346 9488727</a></p>
+            <p><a href="contact.html">Send an Enquiry</a></p>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <div class="footer-bottom-content">
+            <p>© 2026 Afsar Corporation Consultants. All rights reserved.</p>
+            <div>
+              <a href="privacy.html">Privacy Policy</a>
+              <a href="terms.html">Terms & Conditions</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- WHATSAPP -->
+    <a
+      href="https://wa.me/923073983720"
+      class="whatsapp-float"
+      target="_blank"
+      rel="noopener noreferrer"
+      aria-label="Contact us on WhatsApp"
+    >
+      WhatsApp
+    </a>
+
+    <!-- SHARED JAVASCRIPT -->
+    <script src="js/navigation.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/forms.js"></script>
+    <script src="js/faq.js"></script>
+    <script src="js/animations.js"></script>
+
+    <!-- BLOG FILTER FUNCTIONALITY -->
+    <script>
+      document.addEventListener("DOMContentLoaded", function () {
+        const filterButtons = document.querySelectorAll(".blog-filter button");
+        const blogCards = document.querySelectorAll(".blog-card");
+        const emptyMessage = document.getElementById("blogEmpty");
+
+        filterButtons.forEach(function (button) {
+          button.addEventListener("click", function () {
+            const selectedCategory = button.dataset.filter;
+            let visibleCount = 0;
+
+            filterButtons.forEach(function (item) {
+              item.classList.remove("active");
+            });
+
+            button.classList.add("active");
+
+            blogCards.forEach(function (card) {
+              const category = card.dataset.category;
+              const shouldShow =
+                selectedCategory === "all" || category === selectedCategory;
+
+              card.hidden = !shouldShow;
+
+              if (shouldShow) {
+                visibleCount++;
+              }
+            });
+
+            emptyMessage.style.display = visibleCount === 0 ? "block" : "none";
+          });
+        });
+      });
+    </script>
+  </body>
+</html>
