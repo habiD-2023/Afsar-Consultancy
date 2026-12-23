@@ -518,3 +518,22 @@
     height: 50px;
   }
 }
+
+/* FOOTER HEADING VISIBILITY FIX */
+.footer-column h3,
+.footer-brand h3 {
+  color: #a84427;
+  font-weight: 700;
+  opacity: 1;
+}
+
+/* Footer paragraph and link contrast */
+.footer-description,
+.footer-links a,
+.footer-contact {
+  color: #e8b38d;
+}
+
+.footer-links a:hover {
+  color: #a84427;
+}
